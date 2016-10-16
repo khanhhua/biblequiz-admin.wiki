@@ -9,6 +9,14 @@ Bible Quiz Admin Frontend is built on top of EmberJS. Workflow must comply with 
 
 `build.sh` is the shortcut for `ember build -p --output-path '../dist/'`
 
+## Bible Quiz Admin: Back End
+
+Boot the KoaJS powered server on your local machine.
+```
+PORT=5000 ./runserver.js
+```
+Static assets (JS, CSS, HTML, Images) are read from directory `frontend` (as NODE_ENV flat is not `production`)
+
 # Deployment
 
 Deployment environment is Heroku. Deployment steps:
