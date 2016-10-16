@@ -30,6 +30,7 @@ and commit the output in the project `dist` directory
 ```
 cd ..
 git add dist
+git commit -m 'Build and deploy'
 ```
 1. Deploy to Heroku with the standard Heroku push
 ```
