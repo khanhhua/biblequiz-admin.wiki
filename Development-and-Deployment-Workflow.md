@@ -15,7 +15,7 @@ Boot the KoaJS powered server on your local machine.
 ```
 PORT=5000 ./runserver.js
 ```
-Static assets (JS, CSS, HTML, Images) are read from directory `frontend` (as NODE_ENV flat is not `production`)
+Static assets (JS, CSS, HTML, Images) are read from directory `frontend/dist` (as NODE_ENV flat is not `production`)
 
 # Deployment
 
