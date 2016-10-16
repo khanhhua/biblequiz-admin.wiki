@@ -22,6 +22,15 @@ git checkout heroku
 ```
 git merge feature/login
 ```
+1. If changes involve Front End UI, perform the Ember build
+```
+ember build -p --output-path '../dist/'
+```
+and commit the output in the project `dist` directory
+```
+cd ..
+git add dist
+```
 1. Deploy to Heroku with the standard Heroku push
 ```
 git push heroku heroku:master
