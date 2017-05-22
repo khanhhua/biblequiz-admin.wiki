@@ -44,4 +44,4 @@ git commit -m 'Build and deploy'
 ```
 git push heroku heroku:master
 ```
-1. If everything is correct, create a pull request to merge with `master`
+1. If everything is correct, create a pull request to merge feature branch `feature/login` with `master`
