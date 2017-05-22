@@ -73,6 +73,10 @@ Accessible only to the admin portal, items are indexed by the natural `_id` key.
 
 ## Admin
 
+## Moderator
+
+## Editor
+
 ## Public User
 
 # Server Application Design
