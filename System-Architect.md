@@ -79,6 +79,28 @@ Accessible only to the admin portal, items are indexed by the natural `_id` key.
 
 ## User Authentication
 
+### Admin User
+
+Admin users must created and maintained manually as they can perform system wide alternations.
+
+### Public User
+
+Public user are generated/register on the fly as the log in with a valid auth token from a OAuth2 provider (Facebook, Twitter, Google...).
+
+Personal information of public users is revealed as much as they allow.
+
 ## Random Question Generation
+
+Random questions are generated in CouchDB using a specialised view `public-question-r1`. The view is defined by the map function
+
+```
+function (doc) {
+  if (doc.doctype==='question' && doc.status==='public') {
+    emit([doc.category,doc.rFactor[Math.floor(Math.random() * 3)]], doc);
+  }
+}
+```
+
+which will shuffle questions based on the `rFactor` attribute of each questions.
 
 ## Sharable Results
