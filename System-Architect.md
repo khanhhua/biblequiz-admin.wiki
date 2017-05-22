@@ -56,14 +56,18 @@
 
 ### Views
 
-#### Admin View
+#### Questions: Admin View
 
 Accessible only to the admin portal, items are indexed by the natural `_id` key.
 
-#### Public View
+#### Questions: Public View
 
 - Used mainly in the public view, items are indexed by `[category, status]` composite key.
 - Only item with `status == 'public'` are visible
+
+#### Question Categories: Public View
+
+- Used to list all available categories of questions
 
 # User Roles
 
