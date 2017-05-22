@@ -66,3 +66,15 @@ Accessible only to the admin portal, items are indexed by the natural `_id` key.
 - Only item with `status == 'public'` are visible
 
 # User Roles
+
+## Admin
+
+## Public User
+
+# Server Application Design
+
+## User Authentication
+
+## Random Question Generation
+
+## Sharable Results
