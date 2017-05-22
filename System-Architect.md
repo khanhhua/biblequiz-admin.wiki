@@ -4,7 +4,7 @@
 
 ### Structure
 
-Question::
+#### Question::
 
 - createdAt: ISO-8601
 - updatedAt: ISO-8601
@@ -17,7 +17,7 @@ Question::
 - author: String
 - status: String
 
-Choice::
+#### Choice::
 
 - id: String
 - text: String
